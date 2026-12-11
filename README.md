@@ -4,7 +4,7 @@
 
 * :office: I am currently working at [Stryker](https://www.stryker.com/us/en/index.html), Gurugram
 * :telescope: I am currently learning Vulkan.  
-* :goal_net: 2025 Goals: Contribute more to Visualization based projects
+* :goal_net: 2027 Goals: Contribute more to Visualization based projects
 * :speech_balloon: Ask me about anything related to C/C++/Python/Qt
 * :smile: Pronouns: he/him
 * :zap: Fun fact: I love thrash metal
